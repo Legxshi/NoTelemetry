@@ -27,7 +27,7 @@ labyMod {
         displayName = "No Telemetry"
         author = "Legxshi"
         description = "Removes telemetry from the game."
-        minecraftVersion = "1.8.9<26.1.2"
+        minecraftVersion = "1.8.9<26.3"
         version = rootProject.version.toString()
     }
 }

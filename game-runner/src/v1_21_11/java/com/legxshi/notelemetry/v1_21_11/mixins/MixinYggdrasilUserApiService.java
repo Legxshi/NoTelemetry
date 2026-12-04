@@ -20,6 +20,5 @@ public class MixinYggdrasilUserApiService {
     )
     private void noTelemetry$stopTelemetry(Executor executor, CallbackInfoReturnable<TelemetrySession> cir) {
         cir.setReturnValue(TelemetrySession.DISABLED);
-        cir.cancel();
     }
 }

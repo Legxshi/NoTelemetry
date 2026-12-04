@@ -12,16 +12,8 @@ public class NoTelemetryConfiguration extends AddonConfig {
     @SwitchSetting
     private final ConfigProperty<Boolean> enabled = new ConfigProperty<>(true);
 
-    @SwitchSetting
-    @SettingSection("laby-telemetry")
-    private ConfigProperty<Boolean> disableLabyTelemetry = new ConfigProperty<>(true);
-
     @Override
     public ConfigProperty<Boolean> enabled() {
         return this.enabled;
-    }
-
-    public ConfigProperty<Boolean> disableLabyTelemetry() {
-        return disableLabyTelemetry;
     }
 }
